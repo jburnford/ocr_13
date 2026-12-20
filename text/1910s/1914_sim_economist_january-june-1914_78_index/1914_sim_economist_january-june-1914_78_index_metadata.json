@@ -1,0 +1,129 @@
+{
+  "file_name": "1914_sim_economist_january-june-1914_78_index.pdf",
+  "num_pages": 10,
+  "total_token_count": 25620,
+  "total_chunks": 78,
+  "total_images": 2,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1755,
+        2730
+      ],
+      "token_count": 550,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1659,
+        2688
+      ],
+      "token_count": 175,
+      "num_chunks": 3,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1659,
+        2688
+      ],
+      "token_count": 3475,
+      "num_chunks": 11,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1663,
+        2700
+      ],
+      "token_count": 177,
+      "num_chunks": 3,
+      "num_images": 1
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1663,
+        2700
+      ],
+      "token_count": 3475,
+      "num_chunks": 11,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1665,
+        2734
+      ],
+      "token_count": 3808,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1665,
+        2734
+      ],
+      "token_count": 3933,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1668,
+        2707
+      ],
+      "token_count": 3876,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1668,
+        2707
+      ],
+      "token_count": 3161,
+      "num_chunks": 14,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        1667,
+        2730
+      ],
+      "token_count": 2990,
+      "num_chunks": 4,
+      "num_images": 0
+    }
+  ]
+}

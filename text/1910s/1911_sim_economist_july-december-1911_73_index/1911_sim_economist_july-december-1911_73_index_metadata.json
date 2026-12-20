@@ -1,0 +1,105 @@
+{
+  "file_name": "1911_sim_economist_july-december-1911_73_index.pdf",
+  "num_pages": 8,
+  "total_token_count": 24151,
+  "total_chunks": 74,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1715,
+        2828
+      ],
+      "token_count": 575,
+      "num_chunks": 11,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1734,
+        2828
+      ],
+      "token_count": 186,
+      "num_chunks": 3,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1734,
+        2828
+      ],
+      "token_count": 3382,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1738,
+        2774
+      ],
+      "token_count": 4211,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1738,
+        2774
+      ],
+      "token_count": 4411,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1741,
+        2778
+      ],
+      "token_count": 4064,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1741,
+        2778
+      ],
+      "token_count": 3668,
+      "num_chunks": 9,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1820,
+        2790
+      ],
+      "token_count": 3654,
+      "num_chunks": 27,
+      "num_images": 0
+    }
+  ]
+}
