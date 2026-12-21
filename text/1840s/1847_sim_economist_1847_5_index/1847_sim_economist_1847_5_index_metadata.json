@@ -1,0 +1,45 @@
+{
+  "file_name": "1847_sim_economist_1847_5_index.pdf",
+  "num_pages": 3,
+  "total_token_count": 20920,
+  "total_chunks": 350,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1611,
+        2531
+      ],
+      "token_count": 15695,
+      "num_chunks": 344,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1611,
+        2523
+      ],
+      "token_count": 5196,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1611,
+        2523
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    }
+  ]
+}
