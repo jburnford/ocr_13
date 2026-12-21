@@ -17,6 +17,7 @@ Reads  /mnt/data/jic823/tropical_cited/ocr/<cluster>/_validation.tsv           (
        ia_meta/<identifier>.json beside this script (the same metadata, fetched by fetch_ia_meta.py, for items
                                   whose scans went straight to a cluster)
        /mnt/data/jic823/tropical_cited/_work/queue_images*.tsv            (publication name for each item)
+       /mnt/data/jic823/tropical_cited/ocr/<run>/_ia_meta/sim_economist_*.json  (The Economist items of runs without a queue)
 Writes OUT_DIR/text/<folder or decade>/<stem>/<stem>.md.gz and <stem>_metadata.json,
        OUT_DIR/manifest/volumes.tsv and excluded.tsv.
 The run keeps growing: rebuild into a new folder and copy text/ and manifest/ over the repository.
@@ -46,7 +47,8 @@ CONFIG = "chandra --include-headers-footers --paginate_output --max-output-token
 STEM_ITEM = {"indian_tea_gazette_1881_dli500394": "1881_in.ernet.dli.2015.500394",
              "ia_1883_vol11_dli43139": "1886_in.ernet.dli.2015.43139"}
 DATE_NOTE = {"in.ernet.dli.2015.43139": "title page of vol. XI; the archive.org title says 1883"}
-LATEST_PD = 1925          # later works need a licence on the scan to be published
+LATEST_PD = 1930          # US public domain on 1 January 2026 (95 years); later works need a licence on the scan.
+                          # Raise by one each January.
 MONTHS = dict(jan="January", feb="February", mar="March", apr="April", may="May", jun="June", jul="July",
               aug="August", sep="September", sept="September", oct="October", nov="November", dec="December")
 MONTH_NO = ["", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
@@ -58,6 +60,9 @@ pub_of = {}
 for q in sorted((T / "_work").glob("queue_images*.tsv")):
     for r in csv.DictReader(open(q), delimiter="\t"):
         pub_of.setdefault(r["identifier"], PUB_ALIAS.get(r["publication"], r["publication"]))
+for d in sorted((T / "ocr").iterdir()):   # runs started without a queue (the Colab run) list their items in _ia_meta/
+    for f in sorted((d / "_ia_meta").glob("sim_economist_*.json")):
+        pub_of.setdefault(f.stem, "The Economist")
 item_dir = {p.name: p for p in T.glob("*/*") if p.is_dir() and (p / "_metadata.json").exists()
             and not p.parent.name.startswith("_") and p.parent.name not in ("ocr", "ocr_out")}
 folder_of_pub = {}   # publication -> its folder in the tropical_cited tree, for items whose scans are not on spark

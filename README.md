@@ -63,6 +63,9 @@ published here unless their scan carries an open licence. Each issue's licence i
 ## Releases
 
 - **1.0.0** (December 2026): 501 issues, 24,092 scan pages.
+- **Unreleased** (the `main` branch): issues are added here as they are read, before the next release fixes them
+  under a DOI. Now 530 issues and indexes, 24,521 scan pages: 1.0.0 plus the first issues from September 1843.
+  Cite a release, or this repository at the commit you used.
 
 ## Contact
 

@@ -1,0 +1,69 @@
+{
+  "file_name": "1843_sim_economist_september-2-1843-december-28-1844_1_index.pdf",
+  "num_pages": 5,
+  "total_token_count": 30709,
+  "total_chunks": 367,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1588,
+        2568
+      ],
+      "token_count": 5313,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1588,
+        2568
+      ],
+      "token_count": 5313,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1588,
+        2568
+      ],
+      "token_count": 15448,
+      "num_chunks": 329,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1588,
+        2567
+      ],
+      "token_count": 4606,
+      "num_chunks": 26,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1588,
+        2567
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    }
+  ]
+}
