@@ -1,0 +1,57 @@
+{
+  "file_name": "1846_sim_economist_1846-01-10_4_supplement.pdf",
+  "num_pages": 4,
+  "total_token_count": 25004,
+  "total_chunks": 61,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1651,
+        2617
+      ],
+      "token_count": 5414,
+      "num_chunks": 31,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1651,
+        2628
+      ],
+      "token_count": 6976,
+      "num_chunks": 11,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1651,
+        2628
+      ],
+      "token_count": 7121,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1651,
+        2617
+      ],
+      "token_count": 5493,
+      "num_chunks": 14,
+      "num_images": 0
+    }
+  ]
+}

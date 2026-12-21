@@ -1,0 +1,45 @@
+{
+  "file_name": "1845_sim_economist_january-4-1845-december-27-1845_3_index.pdf",
+  "num_pages": 3,
+  "total_token_count": 8050,
+  "total_chunks": 8,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1584,
+        2590
+      ],
+      "token_count": 5151,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1584,
+        2590
+      ],
+      "token_count": 2870,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1584,
+        2590
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    }
+  ]
+}
