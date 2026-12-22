@@ -1,0 +1,57 @@
+{
+  "file_name": "1853_sim_economist_january-1-1853-december-31-1853_11_index.pdf",
+  "num_pages": 4,
+  "total_token_count": 7992,
+  "total_chunks": 25,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1726,
+        2701
+      ],
+      "token_count": 481,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1726,
+        2701
+      ],
+      "token_count": 355,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1726,
+        2701
+      ],
+      "token_count": 4700,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1726,
+        2701
+      ],
+      "token_count": 2456,
+      "num_chunks": 4,
+      "num_images": 0
+    }
+  ]
+}

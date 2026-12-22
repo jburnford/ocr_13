@@ -1,0 +1,57 @@
+{
+  "file_name": "1854_sim_economist_january-7-1854-december-30-1854_12_index.pdf",
+  "num_pages": 4,
+  "total_token_count": 9803,
+  "total_chunks": 28,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1644,
+        2637
+      ],
+      "token_count": 488,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1644,
+        2648
+      ],
+      "token_count": 461,
+      "num_chunks": 11,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1644,
+        2648
+      ],
+      "token_count": 4341,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1644,
+        2644
+      ],
+      "token_count": 4513,
+      "num_chunks": 2,
+      "num_images": 0
+    }
+  ]
+}
