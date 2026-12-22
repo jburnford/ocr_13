@@ -1,0 +1,45 @@
+{
+  "file_name": "1862_sim_economist_1862_20_index.pdf",
+  "num_pages": 3,
+  "total_token_count": 7166,
+  "total_chunks": 11,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1400,
+        2281
+      ],
+      "token_count": 4046,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1400,
+        2419
+      ],
+      "token_count": 3091,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1400,
+        2419
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    }
+  ]
+}
