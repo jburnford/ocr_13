@@ -1,0 +1,45 @@
+{
+  "file_name": "1849_sim_economist_1849_7_index.pdf",
+  "num_pages": 3,
+  "total_token_count": 7785,
+  "total_chunks": 10,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1588,
+        2602
+      ],
+      "token_count": 4220,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1588,
+        2602
+      ],
+      "token_count": 3536,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1588,
+        2602
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    }
+  ]
+}
