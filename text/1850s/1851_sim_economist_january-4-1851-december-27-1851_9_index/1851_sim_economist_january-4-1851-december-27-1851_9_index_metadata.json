@@ -1,0 +1,57 @@
+{
+  "file_name": "1851_sim_economist_january-4-1851-december-27-1851_9_index.pdf",
+  "num_pages": 4,
+  "total_token_count": 8351,
+  "total_chunks": 16,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1707,
+        2517
+      ],
+      "token_count": 487,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1680,
+        2563
+      ],
+      "token_count": 74,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1680,
+        2563
+      ],
+      "token_count": 4454,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1680,
+        2563
+      ],
+      "token_count": 3336,
+      "num_chunks": 3,
+      "num_images": 0
+    }
+  ]
+}
