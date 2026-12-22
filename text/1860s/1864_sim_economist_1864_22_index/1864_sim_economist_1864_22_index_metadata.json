@@ -1,0 +1,45 @@
+{
+  "file_name": "1864_sim_economist_1864_22_index.pdf",
+  "num_pages": 3,
+  "total_token_count": 10067,
+  "total_chunks": 115,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1394,
+        2308
+      ],
+      "token_count": 6181,
+      "num_chunks": 111,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1394,
+        2354
+      ],
+      "token_count": 3857,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1394,
+        2354
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    }
+  ]
+}

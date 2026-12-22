@@ -1,0 +1,45 @@
+{
+  "file_name": "1865_sim_economist_1865_23_index.pdf",
+  "num_pages": 3,
+  "total_token_count": 5502,
+  "total_chunks": 7,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1467,
+        2342
+      ],
+      "token_count": 2698,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1467,
+        2423
+      ],
+      "token_count": 2775,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1467,
+        2423
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    }
+  ]
+}
