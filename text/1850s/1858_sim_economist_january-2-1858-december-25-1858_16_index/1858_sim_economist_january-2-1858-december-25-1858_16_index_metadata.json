@@ -1,0 +1,57 @@
+{
+  "file_name": "1858_sim_economist_january-2-1858-december-25-1858_16_index.pdf",
+  "num_pages": 4,
+  "total_token_count": 9644,
+  "total_chunks": 22,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1795,
+        2963
+      ],
+      "token_count": 488,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1795,
+        2955
+      ],
+      "token_count": 118,
+      "num_chunks": 1,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1795,
+        2955
+      ],
+      "token_count": 4407,
+      "num_chunks": 9,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1795,
+        2963
+      ],
+      "token_count": 4631,
+      "num_chunks": 4,
+      "num_images": 0
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "file_name": "1857_sim_economist_january-3-1857-december-26-1857_15_index.pdf",
+  "num_pages": 4,
+  "total_token_count": 8878,
+  "total_chunks": 28,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1636,
+        2590
+      ],
+      "token_count": 482,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1279,
+        2579
+      ],
+      "token_count": 238,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1636,
+        2579
+      ],
+      "token_count": 3912,
+      "num_chunks": 12,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1640,
+        2617
+      ],
+      "token_count": 4246,
+      "num_chunks": 4,
+      "num_images": 0
+    }
+  ]
+}
