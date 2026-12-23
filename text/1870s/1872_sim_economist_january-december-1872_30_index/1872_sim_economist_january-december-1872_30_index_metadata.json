@@ -1,0 +1,45 @@
+{
+  "file_name": "1872_sim_economist_january-december-1872_30_index.pdf",
+  "num_pages": 3,
+  "total_token_count": 7421,
+  "total_chunks": 19,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1866,
+        2865
+      ],
+      "token_count": 515,
+      "num_chunks": 9,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1866,
+        2865
+      ],
+      "token_count": 2903,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1866,
+        2865
+      ],
+      "token_count": 4003,
+      "num_chunks": 4,
+      "num_images": 0
+    }
+  ]
+}
