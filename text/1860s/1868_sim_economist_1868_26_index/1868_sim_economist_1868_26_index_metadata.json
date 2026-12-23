@@ -1,0 +1,45 @@
+{
+  "file_name": "1868_sim_economist_1868_26_index.pdf",
+  "num_pages": 3,
+  "total_token_count": 7334,
+  "total_chunks": 12,
+  "total_images": 1,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1436,
+        2365
+      ],
+      "token_count": 2825,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1436,
+        2454
+      ],
+      "token_count": 4284,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1436,
+        2454
+      ],
+      "token_count": 225,
+      "num_chunks": 2,
+      "num_images": 1
+    }
+  ]
+}
