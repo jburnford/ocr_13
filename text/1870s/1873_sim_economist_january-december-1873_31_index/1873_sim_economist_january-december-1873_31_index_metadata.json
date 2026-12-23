@@ -1,0 +1,57 @@
+{
+  "file_name": "1873_sim_economist_january-december-1873_31_index.pdf",
+  "num_pages": 4,
+  "total_token_count": 8848,
+  "total_chunks": 24,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1805,
+        2861
+      ],
+      "token_count": 494,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1793,
+        2890
+      ],
+      "token_count": 2425,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1793,
+        2890
+      ],
+      "token_count": 3787,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1793,
+        2890
+      ],
+      "token_count": 2142,
+      "num_chunks": 2,
+      "num_images": 0
+    }
+  ]
+}
