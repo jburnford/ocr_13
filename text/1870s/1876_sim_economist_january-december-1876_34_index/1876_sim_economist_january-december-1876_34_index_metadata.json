@@ -1,0 +1,69 @@
+{
+  "file_name": "1876_sim_economist_january-december-1876_34_index.pdf",
+  "num_pages": 5,
+  "total_token_count": 9354,
+  "total_chunks": 18,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1590,
+        2452
+      ],
+      "token_count": 500,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1590,
+        2452
+      ],
+      "token_count": 2626,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1590,
+        2452
+      ],
+      "token_count": 3745,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1590,
+        2452
+      ],
+      "token_count": 2454,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1590,
+        2452
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    }
+  ]
+}
