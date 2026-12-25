@@ -1,0 +1,69 @@
+{
+  "file_name": "1879_sim_economist_1879_37_index.pdf",
+  "num_pages": 5,
+  "total_token_count": 18820,
+  "total_chunks": 30,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1935,
+        2872
+      ],
+      "token_count": 2691,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1820,
+        2845
+      ],
+      "token_count": 3577,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1820,
+        2845
+      ],
+      "token_count": 3783,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1820,
+        2845
+      ],
+      "token_count": 4478,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1820,
+        2845
+      ],
+      "token_count": 4291,
+      "num_chunks": 7,
+      "num_images": 0
+    }
+  ]
+}

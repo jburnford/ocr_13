@@ -1,0 +1,81 @@
+{
+  "file_name": "1882_sim_economist_1882_40_index.pdf",
+  "num_pages": 6,
+  "total_token_count": 25260,
+  "total_chunks": 39,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1908,
+        2759
+      ],
+      "token_count": 3183,
+      "num_chunks": 3,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1908,
+        2751
+      ],
+      "token_count": 4700,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1908,
+        2751
+      ],
+      "token_count": 4591,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1908,
+        2748
+      ],
+      "token_count": 4235,
+      "num_chunks": 12,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1908,
+        2748
+      ],
+      "token_count": 4755,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1908,
+        2751
+      ],
+      "token_count": 3796,
+      "num_chunks": 8,
+      "num_images": 0
+    }
+  ]
+}

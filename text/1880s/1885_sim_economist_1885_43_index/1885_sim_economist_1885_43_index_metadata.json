@@ -1,0 +1,105 @@
+{
+  "file_name": "1885_sim_economist_1885_43_index.pdf",
+  "num_pages": 8,
+  "total_token_count": 27726,
+  "total_chunks": 48,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1743,
+        2893
+      ],
+      "token_count": 539,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1743,
+        2901
+      ],
+      "token_count": 3317,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1743,
+        2901
+      ],
+      "token_count": 3652,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1743,
+        2936
+      ],
+      "token_count": 4220,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1743,
+        2936
+      ],
+      "token_count": 3673,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1743,
+        2909
+      ],
+      "token_count": 4712,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1743,
+        2909
+      ],
+      "token_count": 4670,
+      "num_chunks": 2,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1837,
+        2940
+      ],
+      "token_count": 2943,
+      "num_chunks": 12,
+      "num_images": 0
+    }
+  ]
+}
