@@ -1,0 +1,117 @@
+{
+  "file_name": "1892_sim_economist_january-december-1892_50_index.pdf",
+  "num_pages": 9,
+  "total_token_count": 44476,
+  "total_chunks": 499,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1801,
+        2754
+      ],
+      "token_count": 3037,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1816,
+        2661
+      ],
+      "token_count": 6983,
+      "num_chunks": 115,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1816,
+        2661
+      ],
+      "token_count": 3503,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1816,
+        2665
+      ],
+      "token_count": 3302,
+      "num_chunks": 12,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1816,
+        2665
+      ],
+      "token_count": 8831,
+      "num_chunks": 166,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1816,
+        2676
+      ],
+      "token_count": 4673,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1816,
+        2676
+      ],
+      "token_count": 4597,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1816,
+        2669
+      ],
+      "token_count": 8998,
+      "num_chunks": 168,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1816,
+        2669
+      ],
+      "token_count": 552,
+      "num_chunks": 8,
+      "num_images": 0
+    }
+  ]
+}
