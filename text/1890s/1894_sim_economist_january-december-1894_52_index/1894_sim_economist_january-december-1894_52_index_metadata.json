@@ -1,0 +1,153 @@
+{
+  "file_name": "1894_sim_economist_january-december-1894_52_index.pdf",
+  "num_pages": 12,
+  "total_token_count": 47886,
+  "total_chunks": 170,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1659,
+        2500
+      ],
+      "token_count": 517,
+      "num_chunks": 9,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1766,
+        2569
+      ],
+      "token_count": 3859,
+      "num_chunks": 8,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1659,
+        2569
+      ],
+      "token_count": 4455,
+      "num_chunks": 11,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1766,
+        2558
+      ],
+      "token_count": 4295,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1659,
+        2558
+      ],
+      "token_count": 3120,
+      "num_chunks": 11,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1766,
+        2569
+      ],
+      "token_count": 4626,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1659,
+        2569
+      ],
+      "token_count": 5880,
+      "num_chunks": 41,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1766,
+        2569
+      ],
+      "token_count": 3157,
+      "num_chunks": 6,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1659,
+        2569
+      ],
+      "token_count": 3662,
+      "num_chunks": 11,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        1766,
+        2565
+      ],
+      "token_count": 5059,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 10,
+      "page_box": [
+        0,
+        0,
+        1659,
+        2565
+      ],
+      "token_count": 5986,
+      "num_chunks": 45,
+      "num_images": 0
+    },
+    {
+      "page_num": 11,
+      "page_box": [
+        0,
+        0,
+        1766,
+        2580
+      ],
+      "token_count": 3270,
+      "num_chunks": 10,
+      "num_images": 0
+    }
+  ]
+}
