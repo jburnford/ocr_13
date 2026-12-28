@@ -6,6 +6,8 @@ One script makes four repositories:
   ocr_13  The Economist (text by decade)
   ocr_14  Nature (text by decade)
   ocr_15  The Board of Trade Journal (text by decade)
+Pages found faulty on review are listed by hand in known_faults_<repo>.tsv beside this script and copied to
+manifest/known_faults.tsv.
 
 usage (on spark):
   python3 -I build_cited.py OUT_DIR --exclude "The Economist" "Nature" "Board of Trade Journal"   # ocr_12 (queues that say "Economist" count as The Economist)
@@ -49,6 +51,8 @@ CONFIG = "chandra --include-headers-footers --paginate_output --max-output-token
 # Two pilot volumes were run under hand-made names.
 STEM_ITEM = {"indian_tea_gazette_1881_dli500394": "1881_in.ernet.dli.2015.500394",
              "ia_1883_vol11_dli43139": "1886_in.ernet.dli.2015.43139"}
+# Volumes read but held back after review: the text is too unreliable to publish.
+HOLD = {"1899_kew-bulletin_1899": "faint scan (a library catalogue): the model wrote invented text on many pages"}
 DATE_NOTE = {"in.ernet.dli.2015.43139": "title page of vol. XI; the archive.org title says 1883"}
 LATEST_PD = 1930          # US public domain on 1 January 2026 (95 years); later works need a licence on the scan.
                           # Raise by one each January.
@@ -174,6 +178,8 @@ def one(stem, ocr_dir):
     pub = pub_of.get(ident, "")
     title = re.sub(r"\s+", " ", one_value(m.get("title")).replace(" [electronic resource]", ""))
     vol = re.sub(r"\s+", " ", one_value(m.get("volume")))
+    if stem in HOLD:
+        return "x", [stem, title, HOLD[stem]]
     if lic is None:
         return "x", [stem, title, why]
     inner = STEM_ITEM.get(stem, stem)          # the pilot volumes keep the item name one level down
