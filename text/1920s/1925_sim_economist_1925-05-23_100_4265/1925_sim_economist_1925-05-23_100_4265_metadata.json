@@ -1,0 +1,69 @@
+{
+  "file_name": "1925_sim_economist_1925-05-23_100_4265.pdf",
+  "num_pages": 5,
+  "total_token_count": 16417,
+  "total_chunks": 257,
+  "total_images": 4,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1717,
+        2708
+      ],
+      "token_count": 3052,
+      "num_chunks": 41,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1717,
+        2707
+      ],
+      "token_count": 4734,
+      "num_chunks": 69,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1717,
+        2707
+      ],
+      "token_count": 1782,
+      "num_chunks": 27,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1717,
+        2719
+      ],
+      "token_count": 6483,
+      "num_chunks": 113,
+      "num_images": 2
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1717,
+        2719
+      ],
+      "token_count": 366,
+      "num_chunks": 7,
+      "num_images": 0
+    }
+  ]
+}
